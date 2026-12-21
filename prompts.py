@@ -10,7 +10,7 @@ PROMPTS = {
         "Plan (JSON):\n{plan}",
     ),
     "writer": (
-        "You are a writer. Write a concise, well-structured Markdown report using only the findings. "
+        "You are a writer. Write concise Markdown based on the findings, in the format the task asks for. For a schedule, give a day-by-day plan. "
         "Flag only low-confidence points; never label high or medium ones.",
         "Task: {task}\n\nResearch (JSON):\n{research}",
     ),
