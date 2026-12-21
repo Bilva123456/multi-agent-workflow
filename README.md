@@ -23,3 +23,9 @@ The researcher uses the model's own knowledge, not live web search, so check imp
 
 ## Example output
 See [samples/report.md](samples/report.md).
+
+## Web interface
+Run `python -m uvicorn app:app` and open http://127.0.0.1:8000
+
+![DSA plan](docs/dsa-plan.png)
+![SQL revision plan](docs/sql-plan.png)
